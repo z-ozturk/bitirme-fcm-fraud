@@ -1,0 +1,11 @@
+# Raporlanan butun sonuclar bu surumlerle uretildi (Windows, Python 3.11.9).
+# Dolayli bagimliliklar dahil tam liste: requirements-lock.txt
+numpy==2.4.6
+pandas==2.2.3
+pyarrow==23.0.1
+matplotlib==3.9.2
+tabulate==0.10.0
+scipy==1.16.1
+scikit-learn==1.7.1
+lightgbm==4.7.0
+pytest==9.2.0

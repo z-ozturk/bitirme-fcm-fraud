@@ -1,0 +1,432 @@
+variable,group,role,stored_as,missing_rate_train,n_unique_train,top_value_share,near_constant,selected
+TransactionAmt,TransactionAmt,numerical,numeric,0.0,14370,0.048024232488153254,False,True
+ProductCD,ProductCD,categorical,text,0.0,5,0.7122139376108878,False,True
+card1,card,categorical,numeric,0.0,11757,0.02588317200799515,False,True
+card2,card,categorical,numeric,0.017006535360567746,499,0.08297397174989576,False,True
+card3,card,categorical,numeric,0.0023019740831405665,102,0.885195669056489,False,True
+card4,card,categorical,text,0.0023216250814112787,4,0.6545194139379665,False,True
+card5,card,categorical,numeric,0.007498259483010308,108,0.5084388125981134,False,True
+card6,card,categorical,text,0.0023132032250095446,4,0.7291441563119034,False,True
+addr1,addr,categorical,numeric,0.10981258562220675,308,0.09107881134913702,False,True
+addr2,addr,categorical,numeric,0.10981258562220675,64,0.9901387263914424,True,True
+dist1,dist,numerical,numeric,0.6217238978597256,2540,0.07994181731825334,False,True
+dist2,dist,numerical,numeric,0.9255030655557303,1543,0.17006443833138638,False,True
+P_emaildomain,email domain,categorical,text,0.1601415994789678,59,0.4543020546777595,False,True
+R_emaildomain,email domain,categorical,text,0.7455083432524087,60,0.412204646237342,False,True
+C1,C (counts),numerical,numeric,0.0,1535,0.5553708985559324,False,True
+C2,C (counts),numerical,numeric,0.0,992,0.5602527679834707,False,True
+C3,C (counts),numerical,numeric,0.0,20,0.9954943068250725,True,True
+C4,C (counts),numerical,numeric,0.0,1193,0.7423276888180206,False,True
+C5,C (counts),numerical,numeric,0.0,303,0.646439239113347,False,True
+C6,C (counts),numerical,numeric,0.0,1276,0.59551508073753,False,True
+C7,C (counts),numerical,numeric,0.0,1086,0.8868327082444359,False,True
+C8,C (counts),numerical,numeric,0.0,1197,0.7283670581894132,False,True
+C9,C (counts),numerical,numeric,0.0,203,0.364497945067038,False,True
+C10,C (counts),numerical,numeric,0.0,1113,0.7379988546275293,False,True
+C11,C (counts),numerical,numeric,0.0,1387,0.6715307566195792,False,True
+C12,C (counts),numerical,numeric,0.0,1171,0.8618254093022212,False,True
+C13,C (counts),numerical,numeric,0.0,1580,0.36459058548745704,False,True
+C14,C (counts),numerical,numeric,0.0,1078,0.5562327351943764,False,True
+D1,D (time deltas),numerical,numeric,1.6843712803467558e-05,637,0.5079222930293927,False,True
+D2,D (time deltas),numerical,numeric,0.5055612325106116,637,0.05451180114349305,False,True
+D3,D (time deltas),numerical,numeric,0.47952646708738517,583,0.2243569344286169,False,True
+D4,D (time deltas),numerical,numeric,0.31305724616524805,718,0.4137024928483858,False,True
+D5,D (time deltas),numerical,numeric,0.5544332652098727,615,0.23828425257374716,False,True
+D6,D (time deltas),numerical,numeric,0.8775574370606598,733,0.6592764123257521,False,True
+D7,D (time deltas),numerical,numeric,0.9380460170233791,522,0.5393085323304182,False,True
+D8,D (time deltas),numerical,numeric,0.8600006737485122,10362,0.01920994585923401,False,True
+D9,D (time deltas),numerical,numeric,0.8600006737485122,24,0.07766192099458592,False,True
+D10,D (time deltas),numerical,numeric,0.16154804949805737,735,0.4487394113904979,False,True
+D11,D (time deltas),numerical,numeric,0.5836683360657579,592,0.40734572230014027,False,True
+D12,D (time deltas),numerical,numeric,0.8909285377411458,563,0.678892234833861,False,True
+D13,D (time deltas),numerical,numeric,0.8985755833539201,486,0.8202551966564255,False,True
+D14,D (time deltas),numerical,numeric,0.89486715925169,726,0.7570894526034713,False,True
+D15,D (time deltas),numerical,numeric,0.17978698317874547,773,0.36640962717294207,False,True
+M1,M (match flags),categorical,text,0.5753587710827138,2,0.9999537232917284,True,True
+M2,M (match flags),categorical,text,0.5753587710827138,2,0.8932198011423736,False,True
+M3,M (match flags),categorical,text,0.5753587710827138,2,0.7829093505394542,False,True
+M4,M (match flags),categorical,text,0.49468861589597324,3,0.6349055555555555,False,True
+M5,M (match flags),categorical,text,0.608942327127361,2,0.5519343005434275,False,True
+M6,M (match flags),categorical,text,0.3202803916724684,2,0.5409888199168205,False,True
+M7,M (match flags),categorical,text,0.7108692478720776,2,0.8651461749827658,False,True
+M8,M (match flags),categorical,text,0.7108636333011431,2,0.6337880479634934,False,True
+M9,M (match flags),categorical,text,0.7108636333011431,2,0.8403903102092335,False,True
+V1,V (Vesta features),numerical,numeric,0.5836683360657579,2,0.999966285467688,True,True
+V2,V (Vesta features),numerical,numeric,0.5836683360657579,7,0.9657864926097746,False,True
+V3,V (Vesta features),numerical,numeric,0.5836683360657579,7,0.9414985435322041,False,True
+V4,V (Vesta features),numerical,numeric,0.5836683360657579,6,0.7880299924479448,False,True
+V5,V (Vesta features),numerical,numeric,0.5836683360657579,7,0.7772008846693279,False,True
+V6,V (Vesta features),numerical,numeric,0.5836683360657579,7,0.9643569964397454,False,True
+V7,V (Vesta features),numerical,numeric,0.5836683360657579,8,0.9429684971410076,False,True
+V8,V (Vesta features),numerical,numeric,0.5836683360657579,7,0.9781664688747438,False,True
+V9,V (Vesta features),numerical,numeric,0.5836683360657579,7,0.9667237566080483,False,True
+V10,V (Vesta features),numerical,numeric,0.5836683360657579,5,0.5556020066889632,False,True
+V11,V (Vesta features),numerical,numeric,0.5836683360657579,5,0.5538960513539756,False,True
+V12,V (Vesta features),numerical,numeric,0.16161542434927123,4,0.5109494183749322,False,True
+V13,V (Vesta features),numerical,numeric,0.16161542434927123,6,0.5252606765200271,False,True
+V14,V (Vesta features),numerical,numeric,0.16161542434927123,2,0.999661806955392,True,True
+V15,V (Vesta features),numerical,numeric,0.16161542434927123,8,0.8765829778399845,False,True
+V16,V (Vesta features),numerical,numeric,0.16161542434927123,15,0.876576280948012,False,True
+V17,V (Vesta features),numerical,numeric,0.16161542434927123,16,0.8692096997783328,False,True
+V18,V (Vesta features),numerical,numeric,0.16161542434927123,16,0.8691058979527602,False,True
+V19,V (Vesta features),numerical,numeric,0.16161542434927123,8,0.7858635307353857,False,True
+V20,V (Vesta features),numerical,numeric,0.16161542434927123,15,0.7782056347649056,False,True
+V21,V (Vesta features),numerical,numeric,0.16161542434927123,6,0.8700535081668598,False,True
+V22,V (Vesta features),numerical,numeric,0.16161542434927123,9,0.8699396610033283,False,True
+V23,V (Vesta features),numerical,numeric,0.16161542434927123,14,0.9706073411329802,False,True
+V24,V (Vesta features),numerical,numeric,0.16161542434927123,14,0.9511327792771375,False,True
+V25,V (Vesta features),numerical,numeric,0.16161542434927123,7,0.9688293163142986,False,True
+V26,V (Vesta features),numerical,numeric,0.16161542434927123,13,0.9640879167978141,False,True
+V27,V (Vesta features),numerical,numeric,0.16161542434927123,4,0.9992298574231699,True,True
+V28,V (Vesta features),numerical,numeric,0.16161542434927123,4,0.9992231605311974,True,True
+V29,V (Vesta features),numerical,numeric,0.16161542434927123,6,0.6249037321778962,False,True
+V30,V (Vesta features),numerical,numeric,0.16161542434927123,8,0.6225330324196541,False,True
+V31,V (Vesta features),numerical,numeric,0.16161542434927123,8,0.8590873475619965,False,True
+V32,V (Vesta features),numerical,numeric,0.16161542434927123,15,0.8590706053320654,False,True
+V33,V (Vesta features),numerical,numeric,0.16161542434927123,7,0.8710078152729318,False,True
+V34,V (Vesta features),numerical,numeric,0.16161542434927123,13,0.8678770182758182,False,True
+V35,V (Vesta features),numerical,numeric,0.31311619916006017,4,0.5122548318409017,False,True
+V36,V (Vesta features),numerical,numeric,0.31311619916006017,5,0.4936263430862477,False,True
+V37,V (Vesta features),numerical,numeric,0.31311619916006017,55,0.9359732547541881,False,True
+V38,V (Vesta features),numerical,numeric,0.31311619916006017,55,0.9062935519599148,False,True
+V39,V (Vesta features),numerical,numeric,0.31311619916006017,15,0.8417354983468136,False,True
+V40,V (Vesta features),numerical,numeric,0.31311619916006017,16,0.8413186256278634,False,True
+V41,V (Vesta features),numerical,numeric,0.31311619916006017,2,0.9994973005447955,True,True
+V42,V (Vesta features),numerical,numeric,0.31311619916006017,9,0.8428798548302061,False,True
+V43,V (Vesta features),numerical,numeric,0.31311619916006017,9,0.8424425471740525,False,True
+V44,V (Vesta features),numerical,numeric,0.31311619916006017,49,0.9427617408931702,False,True
+V45,V (Vesta features),numerical,numeric,0.31311619916006017,49,0.9180313798895696,False,True
+V46,V (Vesta features),numerical,numeric,0.31311619916006017,7,0.9761033844342997,False,True
+V47,V (Vesta features),numerical,numeric,0.31311619916006017,8,0.9617498845426048,False,True
+V48,V (Vesta features),numerical,numeric,0.31311619916006017,6,0.6364093363141095,False,True
+V49,V (Vesta features),numerical,numeric,0.31311619916006017,6,0.6350442825089199,False,True
+V50,V (Vesta features),numerical,numeric,0.31311619916006017,6,0.8266790366153205,False,True
+V51,V (Vesta features),numerical,numeric,0.31311619916006017,7,0.8357766706582911,False,True
+V52,V (Vesta features),numerical,numeric,0.31311619916006017,8,0.8326664732159278,False,True
+V53,V (Vesta features),numerical,numeric,0.1643272621106295,6,0.5226686374630476,False,True
+V54,V (Vesta features),numerical,numeric,0.1643272621106295,7,0.5398145659768879,False,True
+V55,V (Vesta features),numerical,numeric,0.1643272621106295,18,0.9551901370599302,False,True
+V56,V (Vesta features),numerical,numeric,0.1643272621106295,20,0.9248790647675356,False,True
+V57,V (Vesta features),numerical,numeric,0.1643272621106295,7,0.8704582101585595,False,True
+V58,V (Vesta features),numerical,numeric,0.1643272621106295,8,0.870209621069605,False,True
+V59,V (Vesta features),numerical,numeric,0.1643272621106295,12,0.8713316312819135,False,True
+V60,V (Vesta features),numerical,numeric,0.1643272621106295,12,0.8707370330556302,False,True
+V61,V (Vesta features),numerical,numeric,0.1643272621106295,7,0.7887631013168503,False,True
+V62,V (Vesta features),numerical,numeric,0.1643272621106295,8,0.7778554152109648,False,True
+V63,V (Vesta features),numerical,numeric,0.1643272621106295,8,0.8720068529965063,False,True
+V64,V (Vesta features),numerical,numeric,0.1643272621106295,8,0.8713585057780167,False,True
+V65,V (Vesta features),numerical,numeric,0.1643272621106295,2,0.9997950819672131,True,True
+V66,V (Vesta features),numerical,numeric,0.1643272621106295,6,0.9623421123353937,False,True
+V67,V (Vesta features),numerical,numeric,0.1643272621106295,9,0.9531107229239452,False,True
+V68,V (Vesta features),numerical,numeric,0.1643272621106295,3,0.999496103198065,True,True
+V69,V (Vesta features),numerical,numeric,0.1643272621106295,6,0.6233438591776405,False,True
+V70,V (Vesta features),numerical,numeric,0.1643272621106295,7,0.6210696049449073,False,True
+V71,V (Vesta features),numerical,numeric,0.1643272621106295,7,0.8602761354474604,False,True
+V72,V (Vesta features),numerical,numeric,0.1643272621106295,8,0.8600174684224671,False,True
+V73,V (Vesta features),numerical,numeric,0.1643272621106295,6,0.8642266863746305,False,True
+V74,V (Vesta features),numerical,numeric,0.1643272621106295,9,0.8608976081698468,False,True
+V75,V (Vesta features),numerical,numeric,0.17981786331888516,5,0.5016600379241654,False,True
+V76,V (Vesta features),numerical,numeric,0.17981786331888516,7,0.5101998206474491,False,True
+V77,V (Vesta features),numerical,numeric,0.17981786331888516,31,0.9476112567685051,False,True
+V78,V (Vesta features),numerical,numeric,0.17981786331888516,31,0.9169193803437818,False,True
+V79,V (Vesta features),numerical,numeric,0.17981786331888516,8,0.8673201853766062,False,True
+V80,V (Vesta features),numerical,numeric,0.17981786331888516,20,0.8622134295356686,False,True
+V81,V (Vesta features),numerical,numeric,0.17981786331888516,20,0.8620765191914075,False,True
+V82,V (Vesta features),numerical,numeric,0.17981786331888516,8,0.7995221828985289,False,True
+V83,V (Vesta features),numerical,numeric,0.17981786331888516,8,0.788562509840431,False,True
+V84,V (Vesta features),numerical,numeric,0.17981786331888516,8,0.8632436798762331,False,True
+V85,V (Vesta features),numerical,numeric,0.17981786331888516,8,0.8630040867737762,False,True
+V86,V (Vesta features),numerical,numeric,0.17981786331888516,31,0.9522730539905943,False,True
+V87,V (Vesta features),numerical,numeric,0.17981786331888516,31,0.9258733168584552,False,True
+V88,V (Vesta features),numerical,numeric,0.17981786331888516,2,0.9994489358643492,True,True
+V89,V (Vesta features),numerical,numeric,0.17981786331888516,3,0.9991477331069749,True,True
+V90,V (Vesta features),numerical,numeric,0.17981786331888516,6,0.6159356795202662,False,True
+V91,V (Vesta features),numerical,numeric,0.17981786331888516,7,0.6145768443534751,False,True
+V92,V (Vesta features),numerical,numeric,0.17981786331888516,8,0.8482622654554665,False,True
+V93,V (Vesta features),numerical,numeric,0.17981786331888516,8,0.8482451516624339,False,True
+V94,V (Vesta features),numerical,numeric,0.17981786331888516,2,0.8619635681573922,False,True
+V95,V (Vesta features),numerical,numeric,0.0,28,0.8674989332315225,False,True
+V96,V (Vesta features),numerical,numeric,0.0,127,0.642273227479956,False,True
+V97,V (Vesta features),numerical,numeric,0.0,49,0.7787213376153794,False,True
+V98,V (Vesta features),numerical,numeric,0.0,13,0.9480118804320974,False,True
+V99,V (Vesta features),numerical,numeric,0.0,89,0.7064786534013071,False,True
+V100,V (Vesta features),numerical,numeric,0.0,26,0.8506692568553911,False,True
+V101,V (Vesta features),numerical,numeric,0.0,23,0.9425713611965774,False,True
+V102,V (Vesta features),numerical,numeric,0.0,116,0.9074185325757406,False,True
+V103,V (Vesta features),numerical,numeric,0.0,46,0.9277910032115346,False,True
+V104,V (Vesta features),numerical,numeric,0.0,16,0.9582809306712781,False,True
+V105,V (Vesta features),numerical,numeric,0.0,39,0.934452691625306,False,True
+V106,V (Vesta features),numerical,numeric,0.0,24,0.9498618815550116,False,True
+V107,V (Vesta features),numerical,numeric,0.0,1,1.0,True,False
+V108,V (Vesta features),numerical,numeric,0.0,8,0.9959968109237092,True,True
+V109,V (Vesta features),numerical,numeric,0.0,8,0.988349765310935,False,True
+V110,V (Vesta features),numerical,numeric,0.0,8,0.9936499202730927,True,True
+V111,V (Vesta features),numerical,numeric,0.0,10,0.9977176769151301,True,True
+V112,V (Vesta features),numerical,numeric,0.0,10,0.9957806499427314,True,True
+V113,V (Vesta features),numerical,numeric,0.0,10,0.9971169178251398,True,True
+V114,V (Vesta features),numerical,numeric,0.0,7,0.9923248815325533,True,True
+V115,V (Vesta features),numerical,numeric,0.0,7,0.9755401217238978,False,True
+V116,V (Vesta features),numerical,numeric,0.0,7,0.9875974128057133,False,True
+V117,V (Vesta features),numerical,numeric,0.0,4,0.999323444202394,True,True
+V118,V (Vesta features),numerical,numeric,0.0,4,0.9987760235362814,True,True
+V119,V (Vesta features),numerical,numeric,0.0,4,0.9991269342196869,True,True
+V120,V (Vesta features),numerical,numeric,0.0,4,0.9989023513823073,True,True
+V121,V (Vesta features),numerical,numeric,0.0,4,0.9966789812922496,True,True
+V122,V (Vesta features),numerical,numeric,0.0,4,0.9983605452871291,True,True
+V123,V (Vesta features),numerical,numeric,0.0,14,0.9757001369955308,False,True
+V124,V (Vesta features),numerical,numeric,0.0,14,0.9331922204505132,False,True
+V125,V (Vesta features),numerical,numeric,0.0,14,0.9631038471040043,False,True
+V126,V (Vesta features),numerical,numeric,0.0,6146,0.8674989332315225,False,True
+V127,V (Vesta features),numerical,numeric,0.0,16458,0.642273227479956,False,True
+V128,V (Vesta features),numerical,numeric,0.0,9272,0.7787213376153794,False,True
+V129,V (Vesta features),numerical,numeric,0.0,1481,0.9480118804320974,False,True
+V130,V (Vesta features),numerical,numeric,0.0,8983,0.7064786534013071,False,True
+V131,V (Vesta features),numerical,numeric,0.0,3291,0.8506692568553911,False,True
+V132,V (Vesta features),numerical,numeric,0.0,3615,0.9425713611965774,False,True
+V133,V (Vesta features),numerical,numeric,0.0,6265,0.9074185325757406,False,True
+V134,V (Vesta features),numerical,numeric,0.0,4920,0.9277910032115346,False,True
+V135,V (Vesta features),numerical,numeric,0.0,2451,0.9582809306712781,False,True
+V136,V (Vesta features),numerical,numeric,0.0,3209,0.934452691625306,False,True
+V137,V (Vesta features),numerical,numeric,0.0,2784,0.9498618815550116,False,True
+V138,V (Vesta features),numerical,numeric,0.8288369977766299,23,0.9831559265880501,False,True
+V139,V (Vesta features),numerical,numeric,0.8288369977766299,34,0.5942333240392974,False,True
+V140,V (Vesta features),numerical,numeric,0.8288369977766299,34,0.5856226730740844,False,True
+V141,V (Vesta features),numerical,numeric,0.8288369977766299,6,0.9678371684899378,False,True
+V142,V (Vesta features),numerical,numeric,0.8288369977766299,10,0.967197520132522,False,True
+V143,V (Vesta features),numerical,numeric,0.8288369977766299,55,0.7705630545669253,False,True
+V144,V (Vesta features),numerical,numeric,0.8288369977766299,63,0.7602302734086697,False,True
+V145,V (Vesta features),numerical,numeric,0.8288369977766299,255,0.749651473651408,False,True
+V146,V (Vesta features),numerical,numeric,0.8288369977766299,18,0.9186990536484558,False,True
+V147,V (Vesta features),numerical,numeric,0.8288369977766299,18,0.916681701136606,False,True
+V148,V (Vesta features),numerical,numeric,0.8288369977766299,16,0.7244099653933838,False,True
+V149,V (Vesta features),numerical,numeric,0.8288369977766299,16,0.7206704826884912,False,True
+V150,V (Vesta features),numerical,numeric,0.8288369977766299,1985,0.8023650587984451,False,True
+V151,V (Vesta features),numerical,numeric,0.8288369977766299,56,0.8313624510012957,False,True
+V152,V (Vesta features),numerical,numeric,0.8288369977766299,27,0.8238342818717095,False,True
+V153,V (Vesta features),numerical,numeric,0.8288369977766299,8,0.7299699857309213,False,True
+V154,V (Vesta features),numerical,numeric,0.8288369977766299,9,0.7285102753768185,False,True
+V155,V (Vesta features),numerical,numeric,0.8288369977766299,15,0.7234914959570944,False,True
+V156,V (Vesta features),numerical,numeric,0.8288369977766299,17,0.7197356120122681,False,True
+V157,V (Vesta features),numerical,numeric,0.8288369977766299,16,0.6853586131111512,False,True
+V158,V (Vesta features),numerical,numeric,0.8288369977766299,17,0.6787817158977218,False,True
+V159,V (Vesta features),numerical,numeric,0.8288369977766299,6309,0.8199635892473471,False,True
+V160,V (Vesta features),numerical,numeric,0.8288369977766299,8611,0.7771563530202883,False,True
+V161,V (Vesta features),numerical,numeric,0.8288369977766299,64,0.9678371684899378,False,True
+V162,V (Vesta features),numerical,numeric,0.8288369977766299,129,0.9661150382968953,False,True
+V163,V (Vesta features),numerical,numeric,0.8288369977766299,87,0.967197520132522,False,True
+V164,V (Vesta features),numerical,numeric,0.8288369977766299,689,0.7705630545669253,False,True
+V165,V (Vesta features),numerical,numeric,0.8288369977766299,1102,0.7584425382558921,False,True
+V166,V (Vesta features),numerical,numeric,0.8288369977766299,874,0.7602302734086697,False,True
+V167,V (Vesta features),numerical,numeric,0.7345543153592202,59,0.7792736579381531,False,True
+V168,V (Vesta features),numerical,numeric,0.7345543153592202,213,0.7526545116121663,False,True
+V169,V (Vesta features),numerical,numeric,0.73458519549936,20,0.9374266222433761,False,True
+V170,V (Vesta features),numerical,numeric,0.73458519549936,49,0.7417208736580464,False,True
+V171,V (Vesta features),numerical,numeric,0.73458519549936,49,0.7215082764820985,False,True
+V172,V (Vesta features),numerical,numeric,0.7345543153592202,32,0.9274398240196285,False,True
+V173,V (Vesta features),numerical,numeric,0.7345543153592202,8,0.9502199754642752,False,True
+V174,V (Vesta features),numerical,numeric,0.73458519549936,9,0.9024697234121318,False,True
+V175,V (Vesta features),numerical,numeric,0.73458519549936,15,0.9003754825744354,False,True
+V176,V (Vesta features),numerical,numeric,0.7345543153592202,48,0.8735352595287449,False,True
+V177,V (Vesta features),numerical,numeric,0.7345543153592202,48,0.8805469774525149,False,True
+V178,V (Vesta features),numerical,numeric,0.7345543153592202,127,0.8673484495960067,False,True
+V179,V (Vesta features),numerical,numeric,0.7345543153592202,69,0.8727315030246626,False,True
+V180,V (Vesta features),numerical,numeric,0.73458519549936,67,0.8946956475752287,False,True
+V181,V (Vesta features),numerical,numeric,0.7345543153592202,17,0.9113752696814587,False,True
+V182,V (Vesta features),numerical,numeric,0.7345543153592202,50,0.896971107068827,False,True
+V183,V (Vesta features),numerical,numeric,0.7345543153592202,30,0.9025868268539279,False,True
+V184,V (Vesta features),numerical,numeric,0.73458519549936,17,0.9174149875720556,False,True
+V185,V (Vesta features),numerical,numeric,0.73458519549936,17,0.914982283568671,False,True
+V186,V (Vesta features),numerical,numeric,0.7345543153592202,38,0.9503045814120733,False,True
+V187,V (Vesta features),numerical,numeric,0.7345543153592202,210,0.9364503574601295,False,True
+V188,V (Vesta features),numerical,numeric,0.73458519549936,18,0.8999100957216141,False,True
+V189,V (Vesta features),numerical,numeric,0.73458519549936,18,0.8948754561320006,False,True
+V190,V (Vesta features),numerical,numeric,0.7345543153592202,42,0.9291953974364398,False,True
+V191,V (Vesta features),numerical,numeric,0.7345543153592202,21,0.9824548415753628,False,True
+V192,V (Vesta features),numerical,numeric,0.7345543153592202,44,0.9771881213249292,False,True
+V193,V (Vesta features),numerical,numeric,0.7345543153592202,37,0.9796311180676002,False,True
+V194,V (Vesta features),numerical,numeric,0.73458519549936,8,0.9303083187899942,False,True
+V195,V (Vesta features),numerical,numeric,0.73458519549936,9,0.9286583108572637,False,True
+V196,V (Vesta features),numerical,numeric,0.7345543153592202,38,0.9789542704852151,False,True
+V197,V (Vesta features),numerical,numeric,0.73458519549936,15,0.926278491723518,False,True
+V198,V (Vesta features),numerical,numeric,0.73458519549936,15,0.924734253530065,False,True
+V199,V (Vesta features),numerical,numeric,0.7345543153592202,45,0.905294217183468,False,True
+V200,V (Vesta features),numerical,numeric,0.73458519549936,46,0.85650219472209,False,True
+V201,V (Vesta features),numerical,numeric,0.73458519549936,46,0.8479559997884605,False,True
+V202,V (Vesta features),numerical,numeric,0.7345543153592202,5883,0.7792736579381531,False,True
+V203,V (Vesta features),numerical,numeric,0.7345543153592202,8318,0.7312703583061889,False,True
+V204,V (Vesta features),numerical,numeric,0.7345543153592202,7113,0.7526545116121663,False,True
+V205,V (Vesta features),numerical,numeric,0.7345543153592202,1452,0.9274398240196285,False,True
+V206,V (Vesta features),numerical,numeric,0.7345543153592202,1109,0.9502199754642752,False,True
+V207,V (Vesta features),numerical,numeric,0.7345543153592202,2120,0.8977431363424849,False,True
+V208,V (Vesta features),numerical,numeric,0.73458519549936,1611,0.9024697234121318,False,True
+V209,V (Vesta features),numerical,numeric,0.73458519549936,2123,0.8944312232270347,False,True
+V210,V (Vesta features),numerical,numeric,0.73458519549936,1779,0.9003754825744354,False,True
+V211,V (Vesta features),numerical,numeric,0.7345543153592202,3816,0.8805469774525149,False,True
+V212,V (Vesta features),numerical,numeric,0.7345543153592202,4561,0.8673484495960067,False,True
+V213,V (Vesta features),numerical,numeric,0.7345543153592202,4254,0.8727315030246626,False,True
+V214,V (Vesta features),numerical,numeric,0.7345543153592202,1384,0.9113752696814587,False,True
+V215,V (Vesta features),numerical,numeric,0.7345543153592202,1652,0.896971107068827,False,True
+V216,V (Vesta features),numerical,numeric,0.7345543153592202,1527,0.9025868268539279,False,True
+V217,V (Vesta features),numerical,numeric,0.7477260987715318,54,0.7715659218374432,False,True
+V218,V (Vesta features),numerical,numeric,0.7477260987715318,99,0.7147467283895664,False,True
+V219,V (Vesta features),numerical,numeric,0.7477260987715318,78,0.7434679070595567,False,True
+V220,V (Vesta features),numerical,numeric,0.7303068924472792,24,0.941698154451488,False,True
+V221,V (Vesta features),numerical,numeric,0.7303068924472792,71,0.619294465436301,False,True
+V222,V (Vesta features),numerical,numeric,0.7303068924472792,71,0.6039617358357015,False,True
+V223,V (Vesta features),numerical,numeric,0.7477260987715318,17,0.9284140478945963,False,True
+V224,V (Vesta features),numerical,numeric,0.7477260987715318,77,0.8689686637585685,False,True
+V225,V (Vesta features),numerical,numeric,0.7477260987715318,34,0.8992811359387519,False,True
+V226,V (Vesta features),numerical,numeric,0.7477260987715318,32,0.9414782337754829,False,True
+V227,V (Vesta features),numerical,numeric,0.7303068924472792,41,0.9100230042989934,False,True
+V228,V (Vesta features),numerical,numeric,0.7477260987715318,54,0.8688017448588979,False,True
+V229,V (Vesta features),numerical,numeric,0.7477260987715318,90,0.8177802011929137,False,True
+V230,V (Vesta features),numerical,numeric,0.7477260987715318,65,0.8457669367043532,False,True
+V231,V (Vesta features),numerical,numeric,0.7477260987715318,52,0.8783940176266358,False,True
+V232,V (Vesta features),numerical,numeric,0.7477260987715318,52,0.8625812338645064,False,True
+V233,V (Vesta features),numerical,numeric,0.7477260987715318,52,0.8704041662957358,False,True
+V234,V (Vesta features),numerical,numeric,0.7303068924472792,121,0.8669810240556267,False,True
+V235,V (Vesta features),numerical,numeric,0.7477260987715318,16,0.9102977833170124,False,True
+V236,V (Vesta features),numerical,numeric,0.7477260987715318,29,0.894674174307843,False,True
+V237,V (Vesta features),numerical,numeric,0.7477260987715318,17,0.9029978634380842,False,True
+V238,V (Vesta features),numerical,numeric,0.7303068924472792,18,0.9220456130489544,False,True
+V239,V (Vesta features),numerical,numeric,0.7303068924472792,18,0.919557817818443,False,True
+V240,V (Vesta features),numerical,numeric,0.7477260987715318,5,0.9992099172082257,True,True
+V241,V (Vesta features),numerical,numeric,0.7477260987715318,4,0.9997440576871717,True,True
+V242,V (Vesta features),numerical,numeric,0.7477260987715318,20,0.9466749755185614,False,True
+V243,V (Vesta features),numerical,numeric,0.7477260987715318,42,0.9285364550876881,False,True
+V244,V (Vesta features),numerical,numeric,0.7477260987715318,22,0.9475540817234933,False,True
+V245,V (Vesta features),numerical,numeric,0.7303068924472792,49,0.7614839334228524,False,True
+V246,V (Vesta features),numerical,numeric,0.7477260987715318,45,0.9250756699011841,False,True
+V247,V (Vesta features),numerical,numeric,0.7477260987715318,12,0.9861457313273391,False,True
+V248,V (Vesta features),numerical,numeric,0.7477260987715318,15,0.9674396866375857,False,True
+V249,V (Vesta features),numerical,numeric,0.7477260987715318,15,0.9792019051010415,False,True
+V250,V (Vesta features),numerical,numeric,0.7303068924472792,14,0.7902861484974342,False,True
+V251,V (Vesta features),numerical,numeric,0.7303068924472792,14,0.7872050297182234,False,True
+V252,V (Vesta features),numerical,numeric,0.7477260987715318,18,0.9815498976230749,False,True
+V253,V (Vesta features),numerical,numeric,0.7477260987715318,59,0.9559334104869581,False,True
+V254,V (Vesta features),numerical,numeric,0.7477260987715318,38,0.9714568681563251,False,True
+V255,V (Vesta features),numerical,numeric,0.7303068924472792,35,0.786091246916279,False,True
+V256,V (Vesta features),numerical,numeric,0.7303068924472792,41,0.7820316647409674,False,True
+V257,V (Vesta features),numerical,numeric,0.7477260987715318,48,0.899848660197632,False,True
+V258,V (Vesta features),numerical,numeric,0.7477260987715318,66,0.8789726698121606,False,True
+V259,V (Vesta features),numerical,numeric,0.7303068924472792,63,0.72272012824116,False,True
+V260,V (Vesta features),numerical,numeric,0.7477260987715318,8,0.9035876435502537,False,True
+V261,V (Vesta features),numerical,numeric,0.7477260987715318,40,0.8619469420457581,False,True
+V262,V (Vesta features),numerical,numeric,0.7477260987715318,21,0.8848815988605003,False,True
+V263,V (Vesta features),numerical,numeric,0.7477260987715318,5965,0.7715659218374432,False,True
+V264,V (Vesta features),numerical,numeric,0.7477260987715318,7870,0.7147467283895664,False,True
+V265,V (Vesta features),numerical,numeric,0.7477260987715318,6814,0.7434679070595567,False,True
+V266,V (Vesta features),numerical,numeric,0.7477260987715318,1349,0.9284140478945963,False,True
+V267,V (Vesta features),numerical,numeric,0.7477260987715318,2321,0.8689686637585685,False,True
+V268,V (Vesta features),numerical,numeric,0.7477260987715318,1762,0.8992811359387519,False,True
+V269,V (Vesta features),numerical,numeric,0.7477260987715318,126,0.9843763909908306,False,True
+V270,V (Vesta features),numerical,numeric,0.7303068924472792,1469,0.9114698810230147,False,True
+V271,V (Vesta features),numerical,numeric,0.7303068924472792,1770,0.9075560274386119,False,True
+V272,V (Vesta features),numerical,numeric,0.7303068924472792,1591,0.9100230042989934,False,True
+V273,V (Vesta features),numerical,numeric,0.7477260987715318,3973,0.8783940176266358,False,True
+V274,V (Vesta features),numerical,numeric,0.7477260987715318,4665,0.8625812338645064,False,True
+V275,V (Vesta features),numerical,numeric,0.7477260987715318,4321,0.8704041662957358,False,True
+V276,V (Vesta features),numerical,numeric,0.7477260987715318,1382,0.9102977833170124,False,True
+V277,V (Vesta features),numerical,numeric,0.7477260987715318,1577,0.894674174307843,False,True
+V278,V (Vesta features),numerical,numeric,0.7477260987715318,1487,0.9029978634380842,False,True
+V279,V (Vesta features),numerical,numeric,3.3687425606935116e-05,56,0.8378401140919248,False,True
+V280,V (Vesta features),numerical,numeric,3.3687425606935116e-05,150,0.7283915958271103,False,True
+V281,V (Vesta features),numerical,numeric,1.6843712803467558e-05,23,0.9519918025883608,False,True
+V282,V (Vesta features),numerical,numeric,1.6843712803467558e-05,33,0.5587378231941832,False,True
+V283,V (Vesta features),numerical,numeric,1.6843712803467558e-05,52,0.5068442772521827,False,True
+V284,V (Vesta features),numerical,numeric,3.3687425606935116e-05,13,0.9260058842685652,False,True
+V285,V (Vesta features),numerical,numeric,3.3687425606935116e-05,96,0.6255881461185163,False,True
+V286,V (Vesta features),numerical,numeric,3.3687425606935116e-05,9,0.9702277346688976,False,True
+V287,V (Vesta features),numerical,numeric,3.3687425606935116e-05,31,0.8027394414436672,False,True
+V288,V (Vesta features),numerical,numeric,1.6843712803467558e-05,11,0.840375059655821,False,True
+V289,V (Vesta features),numerical,numeric,1.6843712803467558e-05,12,0.8358805199180259,False,True
+V290,V (Vesta features),numerical,numeric,3.3687425606935116e-05,56,0.9379035608808436,False,True
+V291,V (Vesta features),numerical,numeric,3.3687425606935116e-05,147,0.7970348452010646,False,True
+V292,V (Vesta features),numerical,numeric,3.3687425606935116e-05,104,0.8910118920618522,False,True
+V293,V (Vesta features),numerical,numeric,3.3687425606935116e-05,55,0.9259441219076708,False,True
+V294,V (Vesta features),numerical,numeric,3.3687425606935116e-05,231,0.8791226375896958,False,True
+V295,V (Vesta features),numerical,numeric,3.3687425606935116e-05,144,0.9061717442813668,False,True
+V296,V (Vesta features),numerical,numeric,1.6843712803467558e-05,60,0.918694028803234,False,True
+V297,V (Vesta features),numerical,numeric,3.3687425606935116e-05,13,0.9568196875947491,False,True
+V298,V (Vesta features),numerical,numeric,3.3687425606935116e-05,44,0.9261659049308824,False,True
+V299,V (Vesta features),numerical,numeric,3.3687425606935116e-05,26,0.9454273393897878,False,True
+V300,V (Vesta features),numerical,numeric,1.6843712803467558e-05,12,0.9666825748856012,False,True
+V301,V (Vesta features),numerical,numeric,1.6843712803467558e-05,12,0.9635074815417871,False,True
+V302,V (Vesta features),numerical,numeric,3.3687425606935116e-05,11,0.7330686909748346,False,True
+V303,V (Vesta features),numerical,numeric,3.3687425606935116e-05,14,0.7318278289968669,False,True
+V304,V (Vesta features),numerical,numeric,3.3687425606935116e-05,11,0.7324370304656882,False,True
+V305,V (Vesta features),numerical,numeric,3.3687425606935116e-05,2,0.999991577859878,True,True
+V306,V (Vesta features),numerical,numeric,3.3687425606935116e-05,9930,0.8378401140919248,False,True
+V307,V (Vesta features),numerical,numeric,3.3687425606935116e-05,24887,0.5606983638589124,False,True
+V308,V (Vesta features),numerical,numeric,3.3687425606935116e-05,14660,0.7283915958271103,False,True
+V309,V (Vesta features),numerical,numeric,3.3687425606935116e-05,2893,0.9260058842685652,False,True
+V310,V (Vesta features),numerical,numeric,3.3687425606935116e-05,13370,0.6255881461185163,False,True
+V311,V (Vesta features),numerical,numeric,3.3687425606935116e-05,2077,0.9702277346688976,False,True
+V312,V (Vesta features),numerical,numeric,3.3687425606935116e-05,5543,0.8027394414436672,False,True
+V313,V (Vesta features),numerical,numeric,1.6843712803467558e-05,3750,0.840375059655821,False,True
+V314,V (Vesta features),numerical,numeric,1.6843712803467558e-05,7819,0.8144914516717666,False,True
+V315,V (Vesta features),numerical,numeric,1.6843712803467558e-05,4761,0.8358805199180259,False,True
+V316,V (Vesta features),numerical,numeric,3.3687425606935116e-05,5720,0.9259441219076708,False,True
+V317,V (Vesta features),numerical,numeric,3.3687425606935116e-05,9711,0.8791226375896958,False,True
+V318,V (Vesta features),numerical,numeric,3.3687425606935116e-05,7566,0.9061717442813668,False,True
+V319,V (Vesta features),numerical,numeric,3.3687425606935116e-05,3138,0.9568196875947491,False,True
+V320,V (Vesta features),numerical,numeric,3.3687425606935116e-05,4229,0.9261659049308824,False,True
+V321,V (Vesta features),numerical,numeric,3.3687425606935116e-05,3605,0.9454273393897878,False,True
+V322,V (Vesta features),numerical,numeric,0.8280930671278101,33,0.8267359069828205,False,True
+V323,V (Vesta features),numerical,numeric,0.8280930671278101,50,0.7740381474949376,False,True
+V324,V (Vesta features),numerical,numeric,0.8280930671278101,34,0.7966882226141485,False,True
+V325,V (Vesta features),numerical,numeric,0.8280930671278101,13,0.9634365405970344,False,True
+V326,V (Vesta features),numerical,numeric,0.8280930671278101,45,0.9101182311058854,False,True
+V327,V (Vesta features),numerical,numeric,0.8280930671278101,19,0.9354464693970866,False,True
+V328,V (Vesta features),numerical,numeric,0.8280930671278101,16,0.9154255666601345,False,True
+V329,V (Vesta features),numerical,numeric,0.8280930671278101,25,0.9031288784375204,False,True
+V330,V (Vesta features),numerical,numeric,0.8280930671278101,16,0.9092037363642302,False,True
+V331,V (Vesta features),numerical,numeric,0.8280930671278101,338,0.8267359069828205,False,True
+V332,V (Vesta features),numerical,numeric,0.8280930671278101,808,0.7740381474949376,False,True
+V333,V (Vesta features),numerical,numeric,0.8280930671278101,540,0.7966882226141485,False,True
+V334,V (Vesta features),numerical,numeric,0.8280930671278101,116,0.9634365405970344,False,True
+V335,V (Vesta features),numerical,numeric,0.8280930671278101,495,0.9101182311058854,False,True
+V336,V (Vesta features),numerical,numeric,0.8280930671278101,274,0.9354464693970866,False,True
+V337,V (Vesta features),numerical,numeric,0.8280930671278101,148,0.9154255666601345,False,True
+V338,V (Vesta features),numerical,numeric,0.8280930671278101,210,0.9031288784375204,False,True
+V339,V (Vesta features),numerical,numeric,0.8280930671278101,172,0.9092037363642302,False,True
+id_01,id (identity),numerical,numeric,0.7259359489747793,65,0.5774998463524061,False,True
+id_02,id (identity),numerical,numeric,0.7322074247086038,82152,6.289835625628983e-05,False,True
+id_03,id (identity),numerical,numeric,0.8774984840658477,22,0.9609505694708619,False,True
+id_04,id (identity),numerical,numeric,0.8774984840658477,15,0.9911084630015812,True,True
+id_05,id (identity),numerical,numeric,0.7394277629303568,85,0.6806830424477484,False,True
+id_06,id (identity),numerical,numeric,0.7394277629303568,99,0.6799935358758888,False,True
+id_07,id (identity),numerical,numeric,0.9900594021604869,80,0.0674950578932505,False,True
+id_08,id (identity),numerical,numeric,0.9900594021604869,93,0.09658288619034171,False,True
+id_09,id (identity),numerical,numeric,0.8600006737485122,39,0.9330659715259675,False,True
+id_10,id (identity),numerical,numeric,0.8600006737485122,56,0.9708241427712051,False,True
+id_11,id (identity),numerical,numeric,0.7318902014508051,335,0.9405894979320455,False,True
+id_12,id (identity),categorical,text,0.7259359489747793,2,0.8656710302583328,False,True
+id_13,id (identity),categorical,numeric,0.7644603274417769,49,0.4737852043431105,False,True
+id_14,id (identity),categorical,numeric,0.8331798683944573,25,0.5384524771136241,False,True
+id_15,id (identity),categorical,text,0.7318902014508051,3,0.46979739280665933,False,True
+id_16,id (identity),categorical,text,0.7510162373391426,2,0.5079939566138998,False,True
+id_17,id (identity),categorical,numeric,0.734425180227727,100,0.6205682755121457,False,True
+id_18,id (identity),categorical,numeric,0.9149083702023492,18,0.5395401009534493,False,True
+id_19,id (identity),categorical,numeric,0.7344869405080063,492,0.12247832522732079,False,True
+id_20,id (identity),categorical,numeric,0.7345009769353426,343,0.17315358181337562,False,True
+id_21,id (identity),categorical,numeric,0.9900481730186179,398,0.4916784203102962,False,True
+id_22,id (identity),categorical,numeric,0.9900369438767489,22,0.9236404621020006,False,True
+id_23,id (identity),categorical,text,0.9900369438767489,3,0.666384897154128,False,True
+id_24,id (identity),categorical,numeric,0.9908005255238395,10,0.5718645102227647,False,True
+id_25,id (identity),categorical,numeric,0.9900958968715611,291,0.48639455782312924,False,True
+id_26,id (identity),categorical,numeric,0.9900537875895524,81,0.15156646909398813,False,True
+id_27,id (identity),categorical,text,0.9900369438767489,2,0.99774584389969,True,True
+id_28,id (identity),categorical,text,0.7318902014508051,2,0.5341919271242344,False,True
+id_29,id (identity),categorical,text,0.7318902014508051,2,0.5221716140516204,False,True
+id_30,id (identity),categorical,text,0.8378146967008782,71,0.25925605386599276,False,True
+id_31,id (identity),categorical,text,0.7326593976688301,101,0.2281504972120423,False,True
+id_32,id (identity),categorical,numeric,0.8377585509915332,4,0.6640077518038516,False,True
+id_33,id (identity),categorical,text,0.8493049161183103,164,0.2318181818181818,False,True
+id_34,id (identity),categorical,text,0.8376209940036382,4,0.7537083779952284,False,True
+id_35,id (identity),categorical,text,0.7318902014508051,2,0.6054028584890844,False,True
+id_36,id (identity),categorical,text,0.7318902014508051,2,0.9456049421496256,False,True
+id_37,id (identity),categorical,text,0.7318902014508051,2,0.7802209308413172,False,True
+id_38,id (identity),categorical,text,0.7318902014508051,2,0.5754148997434689,False,True
+DeviceType,Device,categorical,text,0.7322972578435556,2,0.6163380872483222,False,True
+DeviceInfo,Device,categorical,text,0.7694236081478654,1449,0.39933037073111344,False,True

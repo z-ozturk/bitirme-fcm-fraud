@@ -1,0 +1,7 @@
+item,value
+SHAP sample size,20000.0
+SHAP computation time (s),442.4
+Spearman correlation FCM vs SHAP (all candidate variables),-0.1033
+Fraud-only SHAP: fraudulent training transactions,12039.0
+Spearman correlation fraud-only SHAP vs SHAP,0.9484
+Spearman correlation fraud-only SHAP vs FCM,-0.0882

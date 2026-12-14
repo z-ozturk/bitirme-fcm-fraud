@@ -1,0 +1,5 @@
+input,rows,columns,approximate_bound,exact_bound_yu
+"global, training sample",50000,497,1.4485185467204544,1.5256391329930932
+"global, whole training period",356216,497,1.4081659522902088,1.525742156052163
+"family W, training sample",50000,196,1.2368063667284768,1.2775744283512471
+"family other, training sample",50000,460,1.2065591593484484,1.4274345598300866

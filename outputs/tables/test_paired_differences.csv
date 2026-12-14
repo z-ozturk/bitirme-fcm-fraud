@@ -1,0 +1,10 @@
+label,model,compared_with,difference,ci_low,ci_high,share_positive,excludes_zero,compared_label
+SHAP top-k,shap,baseline,-0.004752080608772302,-0.00845671865432956,-0.0010824740571129551,0.007,True,Baseline (all variables)
+FCM top-k,fcm,baseline,-0.10811110923392653,-0.1277140507077281,-0.08855750571897036,0.0,True,Baseline (all variables)
+FCM (product families) top-k,fcm_family,baseline,-0.022272179704852735,-0.03278778790313702,-0.012387555285455553,0.0,True,Baseline (all variables)
+FCM top-k + memberships,fcm_membership,baseline,-0.10657812193218619,-0.12510616457724677,-0.08726720508578896,0.0,True,Baseline (all variables)
+All variables + memberships,all_membership,baseline,-0.0014887328082802131,-0.0054418430002651725,0.0024182971066727846,0.237,False,Baseline (all variables)
+SHAP top-k,shap,fcm,0.10335902862515423,0.08306411190651813,0.12344933634843126,1.0,True,FCM top-k
+SHAP top-k,shap,fcm_family,0.017520099096080433,0.006748158925780768,0.02862673544854469,1.0,True,FCM (product families) top-k
+FCM (product families) top-k,fcm_family,fcm,0.08583892952907379,0.06690516099940304,0.10623803786049292,1.0,True,FCM top-k
+FCM top-k + memberships,fcm_membership,fcm,0.0015329873017403406,-0.0034521291385689293,0.006560965607508435,0.72,False,FCM top-k

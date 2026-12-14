@@ -1,0 +1,14 @@
+item,value
+beta,4.0
+m,1.1
+c,5
+fuzzifier upper bound (training sample),1.4485
+fuzzifier upper bound (whole training period),1.4082
+training transactions,356216
+input columns,497
+final run: iterations,300
+final run: converged,False
+final run: collapsed,False
+final run: partition coefficient,0.9233
+mean fit time on whole training period (s),142.9
+Spearman correlation: weight vs missing rate,0.166

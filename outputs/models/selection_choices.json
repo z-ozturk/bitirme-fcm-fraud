@@ -1,0 +1,10 @@
+{
+  "k_shap": 200,
+  "k_fcm": 300,
+  "k_fcm_family": 300,
+  "membership_c": 2,
+  "membership_beta": 4.0,
+  "membership_m": 1.1,
+  "membership_c_xie_beni": 5,
+  "selection_tolerance": 0.002
+}

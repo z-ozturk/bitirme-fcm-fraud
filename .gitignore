@@ -1,0 +1,32 @@
+# --- Veri: Kaggle yarisma kurallari (Bolum 7) veriyi yeniden dagitmayi yasaklar ---
+# data/ klasorunde yalnizca aciklama dosyasi repoya girer.
+data/*
+!data/README.md
+
+# --- Ciktilar: yalnizca toplu sonuclar repoya girer ---
+# Tahmin dosyalari islem bazinda kimlik, etiket ve skor icerir; FCM .pkl dosyalari
+# egitim islemlerinin uyelik degerlerini ve kategori duzeylerini, LightGBM model
+# dosyalari ve on isleyici kategorik deger listelerini saklar. Hicbiri repoya girmez.
+outputs/predictions/
+outputs/models/*
+!outputs/models/*.json
+outputs/**/*.pkl
+outputs/**/*.parquet
+
+# --- Yerel ortam ve onbellekler ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Isletim sistemi ve editor dosyalari ---
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# --- Word gecici dosyalari ---
+~$*

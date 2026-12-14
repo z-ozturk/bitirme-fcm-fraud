@@ -1,0 +1,7 @@
+change,variant,compared_with,n_seeds,ap_gain,noise,adopt
+remove filter (frequency encoding),all variables,original filter,3,0.00023976394696745285,0.014587777545533373,False
+remove filter (native encoding),+ native categorical,original filter + native,5,0.005145020439470738,0.0011398595355309085,True
+native encoding (no filter),+ native categorical,all variables,3,0.016196600848134346,0.014587777545533373,True
+native encoding (original filter),original filter + native,original filter,3,0.011432088059981527,0.01016691991399668,True
+hour (native encoding),+ both,+ native categorical,5,0.0034401540857986745,0.002086758248289298,True
+hour (frequency encoding),+ hour,all variables,3,-0.00289358172937193,0.014587777545533373,False

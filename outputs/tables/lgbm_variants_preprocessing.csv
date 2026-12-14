@@ -1,0 +1,10 @@
+item,original filter,all variables,+ native categorical,+ hour,+ both
+Predictor variables before filtering,431,431,431,431,431
+Removed: constant in training,1,1,1,1,1
+Removed: near-constant,29,0,0,0,0
+Removed: missing rate above threshold,72,0,0,0,0
+Added: hour of day,0,0,0,1,1
+Model input variables,329,430,430,431,431
+  numerical,295,381,381,382,382
+"  categorical, native LightGBM encoding",28,41,49,41,49
+"  categorical, frequency encoding",6,8,0,8,0

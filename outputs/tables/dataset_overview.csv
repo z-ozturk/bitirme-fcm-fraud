@@ -1,0 +1,20 @@
+metric,value
+Transactions,590540.0
+Fraudulent transactions,20663.0
+Fraud rate,0.03499000914417313
+Transactions with identity record,144233.0
+Share with identity record,0.2442391709283029
+Fraud rate with identity record,0.07847025299342036
+Fraud rate without identity record,0.020938501972857248
+Predictor variables,431.0
+Categorical variables (provider definition),49.0
+  of which stored as text,31.0
+  of which stored as numeric codes,18.0
+Numerical variables,382.0
+Variables with any missing value,414.0
+Variables with missing rate > 50%,214.0
+Variables with missing rate > 80%,74.0
+Variables with missing rate > 90%,12.0
+Share of missing cells,0.4538811463368656
+Time span (days),181.99920138888888
+Distinct days,182.0

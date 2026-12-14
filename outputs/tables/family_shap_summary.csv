@@ -1,0 +1,7 @@
+comparison,n_common,spearman
+SHAP W vs FCM W,423,0.5131646841526254
+SHAP W vs FCM W (FCM input only),169,-0.06237759334295456
+SHAP W vs SHAP all products,431,0.9602117125422144
+SHAP other vs FCM other,423,-0.08484935218290704
+SHAP other vs FCM other (FCM input only),386,-0.02959760837522178
+SHAP other vs SHAP all products,431,0.9338850990285268
